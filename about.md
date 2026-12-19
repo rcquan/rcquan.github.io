@@ -16,7 +16,6 @@ permalink: /about/
 
     <h2>Say hi</h2>
     <ul class="contact">
-      <li><span class="label">Email</span> ryan.quan08 [at] gmail [dot] com</li>
       <li><span class="label">LinkedIn</span> <a href="https://www.linkedin.com/in/ryancquan">linkedin.com/in/ryancquan</a></li>
       <li><span class="label">Instagram</span> <a href="https://www.instagram.com/dancingmathguy">@dancingmathguy</a></li>
     </ul>
